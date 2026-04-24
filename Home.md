@@ -1,6 +1,6 @@
 # dynamic-neural-field-composer
 
-<img src="./dynamic-neural-field-composer/resources/images/logo.png" alt="logo" >
+<img alt="icon" src="https://github.com/user-attachments/assets/bb5d637e-48e1-45d2-802c-7c8ece673cdd" />
 
 A C++20 library and interactive application for building and simulating **Dynamic Neural Field (DNF)** architectures.
 
