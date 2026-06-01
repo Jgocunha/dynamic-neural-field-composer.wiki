@@ -39,21 +39,7 @@ This produces characteristic behaviors that are useful for building cognitive an
 
 The library is useful both as a simulation tool (run and inspect neural field dynamics interactively) and as a C++ framework (link it into your own application and drive fields programmatically).
 
----
-
-## Navigation
-
-| | |
-|---|---|
-| [Getting Started](Getting-Started) | Prerequisites, building, running, and your first simulation |
-| [Architecture](Architecture) | Module overview and design philosophy |
-| [Simulation](Simulation) | The `Simulation` class — lifecycle, elements, persistence |
-| [Elements](Elements) | The `Element` base class, factory, and component system |
-| [Visualization](Visualization) | Plots, heatmaps, and the `Visualization` class |
-| [Application & UI](Application-and-UI) | The `Application` class and available GUI windows |
-| [Element Reference](Element-Reference) | Every element type with its parameters and components |
-| [Testing](Testing) | Google Test setup, how to build and run the test suite |
-| [Examples](Examples) | Walkthrough of all included examples |
+It is also designed to be **easy to build from source** — a deliberate goal, since academic projects are often hard to compile. External dependencies are few and resolved automatically through [vcpkg](https://vcpkg.io/), so setup is a single script away.
 
 ---
 
