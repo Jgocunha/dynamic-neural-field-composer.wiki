@@ -1,5 +1,3 @@
-# Testing
-
 The project uses **Google Test (GTest)** for unit testing. The test suite covers all major library modules and is integrated into the CMake build via `gtest_discover_tests`, so tests are automatically registered with CTest.
 
 ---
@@ -129,5 +127,5 @@ TEST_F(NeuralFieldFixture, ActivationStartsAtRestingLevel)
 To add a new test file:
 
 1. Create `tests/test_my_module.cpp`
-2. Add it to the `add_executable(dnf_composer_tests ...)` list in `CMakeLists.txt`
+2. Add it to the `add_executable(dnf_composer_tests ...)` list in `tests/CMakeLists.txt`
 3. Rebuild — `gtest_discover_tests` will pick it up automatically
