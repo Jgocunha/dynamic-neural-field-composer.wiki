@@ -1,5 +1,3 @@
-# Visualization
-
 The `Visualization` class manages a collection of plots that display element components in real time. It reads directly from the simulation's component buffers on every frame.
 
 ```cpp
