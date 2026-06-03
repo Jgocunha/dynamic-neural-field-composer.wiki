@@ -505,6 +505,6 @@ Copy this checklist into the PR description for each new element:
 - [ ] CMakeLists.txt: source file added
 - [ ] include/dynamic-neural-field-composer.h: include added
 - [ ] tests/elements/test_your_element.cpp + registered in tests/CMakeLists.txt
-- [ ] examples/ex_your_element.cpp + registered in examples/CMakeLists.txt
+- [ ] examples/your_element.cpp + registered in examples/CMakeLists.txt
 - [ ] wiki folder update all pages related with element suite
 ```
