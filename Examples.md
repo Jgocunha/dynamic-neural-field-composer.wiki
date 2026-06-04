@@ -1,3 +1,4 @@
+
 All examples are in the [`examples/`](../examples/) directory and are built as standalone executables. Each follows the same pattern: create a simulation, build elements, wire interactions, set up plots, and run the application loop.
 
 ---
@@ -287,8 +288,6 @@ Demonstrates `GaussFieldCoupling` — a fixed (non-learnable) coupling using a G
 - Plots: input field line plot, output field line plot, coupling weight heatmap, coupling output line plot
 
 **Key concepts:** fixed-basis inter-field projection, `GaussFieldCoupling`, heterogeneous field sizes and spacings
-
-> **Note:** The CMakeLists entry for this example is commented out by default. Uncomment `example_gaussian_field_coupling` in `examples/CMakeLists.txt` to build it.
 
 ---
 
