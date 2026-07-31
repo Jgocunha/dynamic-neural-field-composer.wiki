@@ -1,4 +1,3 @@
-
 The `Application` class ties together the `Simulation`, `Visualization`, and the ImGui-based GUI. It manages the platform window, the render loop, and all registered UI windows.
 
 ```cpp
