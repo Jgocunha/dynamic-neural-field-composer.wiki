@@ -1,4 +1,3 @@
-
 Elements are the building blocks of a DNF simulation. Every entity in the system — neural fields, kernels, stimuli, couplings, noise sources — is an `Element`.
 
 ```cpp
