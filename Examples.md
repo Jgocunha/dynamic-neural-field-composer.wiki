@@ -1,4 +1,3 @@
-
 All examples are in the [`examples/`](../examples/) directory and are built as standalone executables. Each follows the same pattern: create a simulation, build elements, wire interactions, set up plots, and run the application loop.
 
 ---
